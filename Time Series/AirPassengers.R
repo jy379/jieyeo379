@@ -1,13 +1,13 @@
 data <- AirPassengers
 
 print(data)
-# plot(data)
-# 
-# comps <- decompose(data)
-# 
-# print(comps$trend)
-# plot(comps$trend)
-# 
+plot(data)
+
+comps <- decompose(data)
+
+print(comps$trend)
+plot(comps$trend)
+
 # print(comps$seasonal)
 # plot(comps$seasonal)
 # 
@@ -16,6 +16,6 @@ print(data)
 # 
 # plot(decompose(data))
 
-exp_smooth <- HoltWinters(data, beta = 0, gamma = 0)
-plot(exp_smooth)
-print(exp_smooth)
+# exp_smooth <- HoltWinters(data, beta = 0, gamma = 0)
+# plot(exp_smooth)
+# print(exp_smooth)
