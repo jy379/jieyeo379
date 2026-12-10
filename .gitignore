@@ -1,3 +1,6 @@
 .ipynb_checkpoints/
 .Rapp.history
 Not For Github
+.DS_Store
+.Rhistory
+.gitignore
