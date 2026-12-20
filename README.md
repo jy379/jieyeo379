@@ -11,3 +11,5 @@ Main sources of examples:
 2. Elements of Statistical Learning 2ed (Hastie, Tibshirani, Friedman)
 3. Machine Learning for Biomedical Applications with Scikit-Learn and Python (Deprez & Robinson)
 4. UIUC Stat 425 Statistical Modelling Summer 2026 (Culpepper)
+
+Saturday, 19 December 2026 - read vol 1 of hirayasumi; it is quite nice
