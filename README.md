@@ -13,3 +13,4 @@ Main sources of examples:
 4. UIUC Stat 425 Statistical Modelling Summer 2026 (Culpepper)
 
 Saturday, 19 December 2026 - read vol 1 of hirayasumi; it is quite nice
+Sunday, 20 December 2026 - rewatched Casino Royale (2006)
