@@ -15,3 +15,5 @@ Main sources of examples:
 Saturday, 19 December 2026 - read vol 1 of hirayasumi; it is quite nice
 
 Sunday, 20 December 2026 - rewatched Casino Royale (2006)
+
+Wednesday, 30 December 2026 - finished rereading Children of Dune, which I started rereading in the days just before my final defense; first time I read it was probably during the summer of 2024, when studying for the first 3 SOA exams FM, FAM and P.
